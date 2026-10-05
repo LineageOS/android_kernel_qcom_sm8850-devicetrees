@@ -3,17 +3,22 @@ load("//vendor/qcom/sm8850-modules/kleaf:repo_paths.bzl", "modules_label")
 
 exports_files(glob(["qcom/*.config"]))
 
-kernel_dtstree(
-    name = "msm_dt",
+# Everything needed to compile the devicetrees, including the techpack
+# Kbuild files that select their overlays.
+filegroup(
+    name = "msm_dt_srcs",
     srcs = glob(
         [
             "Makefile",
             "qcom/Makefile",
             "qcom/**/bindings/**",
             "qcom/**/*.dtsi",
+            "qcom/**/*.h",
             "qcom/**/*.dts",
             "qcom/**/*.dtso",
             "qcom/**/Makefile",
+            "qcom/**/Kbuild",
+            "qcom/*/config/*.mk",
             "bindings/**/*",
         ],
         exclude = [
@@ -28,5 +33,11 @@ kernel_dtstree(
         modules_label("qcom/opensource/camera-kernel:dt_binding_headers"),
         modules_label("qcom/opensource/synx-kernel:dt_binding_headers"),
     ],
+    visibility = ["//visibility:public"],
+)
+
+kernel_dtstree(
+    name = "msm_dt",
+    srcs = [":msm_dt_srcs"],
     visibility = ["//visibility:public"],
 )
