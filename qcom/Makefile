@@ -1275,5 +1275,29 @@ endif
 
 always-y        := $(dtb-y)
 subdir-y        := $(dts-dirs)
-subdir-y        += audio bt camera data display dsp eSE eva fingerprint graphics mm mmrm nfc securemsm synx video wlan
 clean-files     := *.dtb *.dtbo
+
+# Techpack devicetrees are meant to be built as external devicetree modules.
+# Build them inline instead: collect what each techpack Kbuild selects,
+# keeping the kbuild variables of this directory intact.
+techpacks := $(patsubst $(src)/%/Kbuild,%,$(wildcard $(src)/*/Kbuild))
+techpack-dtb-y :=
+qcom-always-y := $(always-y)
+qcom-subdir-y := $(subdir-y)
+qcom-clean-files := $(clean-files)
+qcom-dtb-y := $(dtb-y)
+define include-techpack
+dtb-y :=
+dtbo-y :=
+include $(src)/$(1)/Kbuild
+techpack-dtb-y += $$(addprefix $(1)/,$$(dtbo-y) $$(dtb-y))
+endef
+$(foreach techpack,$(techpacks),$(eval $(call include-techpack,$(techpack))))
+always-y := $(qcom-always-y) $(techpack-dtb-y)
+subdir-y := $(qcom-subdir-y)
+clean-files := $(qcom-clean-files)
+dtb-y := $(qcom-dtb-y)
+
+# Techpack overlays come from .dts sources rather than .dtso
+$(obj)/%.dtbo: $(src)/%.dts $(DTC) FORCE
+	$(call if_changed_dep,dtc)

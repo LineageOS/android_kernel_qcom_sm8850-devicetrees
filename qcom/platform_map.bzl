@@ -145,6 +145,93 @@ _platform_map = {
             {"name": "canoe-rumi-overlay.dtbo"},
         ],
         "binary_compatible_with": ["alor", "alor-interposer", "chora", "ravelin", "bourtzi"],
+        "techpack_dtbo_list": [
+            # techpack overlays merge_dtbs folds into the blobs above, relative to qcom/
+            {"name": "audio/canoe-audio.dtbo"},
+            {"name": "audio/canoe-audio-rumi.dtbo"},
+            {"name": "audio/canoe-audio-mtp.dtbo"},
+            {"name": "audio/canoe-audio-atp.dtbo"},
+            {"name": "audio/canoe-audio-mtp-wsa885x.dtbo"},
+            {"name": "audio/canoe-audio-cdp-wsa885x.dtbo"},
+            {"name": "audio/canoe-audio-cdp-pandeiro-i2s.dtbo"},
+            {"name": "audio/canoe-audio-cdp.dtbo"},
+            {"name": "audio/canoe-audio-qrd.dtbo"},
+            {"name": "audio/canoe-audio-hdk.dtbo"},
+            {"name": "audio/canoe-audio-qrd-sku2.dtbo"},
+            {"name": "audio/canoe-audio-rcm.dtbo"},
+            {"name": "audio/canoe-audio-mtp-qmp.dtbo"},
+            {"name": "audio/canoe-audio-mtp-3.5mm.dtbo"},
+            {"name": "audio/canoe-audio-mtp-pictor.dtbo"},
+            {"name": "audio/canoe-audio-hamilton-mtp.dtbo"},
+            {"name": "audio/canoe-audio-hamilton-cdp.dtbo"},
+            {"name": "audio/canoe-audio-hamilton-rcm.dtbo"},
+            {"name": "bt/canoe-peach-bt.dtbo"},
+            {"name": "bt/canoe-wcn786x-bt.dtbo"},
+            {"name": "bt/canoe-kiwi-bt.dtbo"},
+            {"name": "bt/canoep-hdk-peach-bt.dtbo"},
+            {"name": "bt/canoe-cdp-kiwi-no-l6k.dtbo"},
+            {"name": "bt/canoe-cdp-peach-no-l6k.dtbo"},
+            {"name": "bt/canoe-wcn786x-no-l6k.dtbo"},
+            {"name": "camera/canoe-camera.dtbo"},
+            {"name": "camera/canoe-camera-v2.dtbo"},
+            {"name": "camera/canoe-camera-sensor-mtp.dtbo"},
+            {"name": "camera/canoe-camera-sensor-cdp.dtbo"},
+            {"name": "camera/canoe-camera-sensor-qrd.dtbo"},
+            {"name": "camera/canoe-camera-sensor-hdk.dtbo"},
+            {"name": "camera/canoe-camera-sensor-rumi.dtbo"},
+            {"name": "data/canoe-ipa.dtbo"},
+            {"name": "data/canoe-smem-mailbox.dtbo"},
+            {"name": "display/display/canoe-sde.dtbo"},
+            {"name": "display/display/canoe-sde-display-rumi-overlay.dtbo"},
+            {"name": "display/display/canoe-sde-display-cdp-overlay.dtbo"},
+            {"name": "display/display/canoe-sde-display-mtp-overlay.dtbo"},
+            {"name": "display/display/canoe-sde-display-atp-overlay.dtbo"},
+            {"name": "display/display/canoe-sde-display-rcm-overlay.dtbo"},
+            {"name": "display/display/canoe-sde-display-cdp-kiwi-overlay.dtbo"},
+            {"name": "display/display/canoe-sde-display-rcm-kiwi-overlay.dtbo"},
+            {"name": "display/display/canoe-sde-display-cdp-st54l-pandeiro-overlay.dtbo"},
+            {"name": "display/display/canoe-sde-display-rcm-st54l-pandeiro-overlay.dtbo"},
+            {"name": "display/display/canoe-sde-display-qrd-sku1-overlay.dtbo"},
+            {"name": "display/display/canoe-sde-display-qrd-sku2-overlay.dtbo"},
+            {"name": "display/display/canoe-sde-display-hdk-overlay.dtbo"},
+            {"name": "dsp/canoe/canoe-dsp.dtbo"},
+            {"name": "dsp/canoe/canoe-dsp_v2.dtbo"},
+            {"name": "eSE/canoe-ese.dtbo"},
+            {"name": "eva/canoe-eva.dtbo"},
+            {"name": "fingerprint/canoe-fingerprint.dtbo"},
+            {"name": "graphics/gpu/canoe-gpu.dtbo"},
+            {"name": "graphics/gpu/canoe-v2-gpu.dtbo"},
+            {"name": "graphics/gpu/canoep-sg-gpu.dtbo"},
+            {"name": "graphics/gpu/canoep-sg-v2-gpu.dtbo"},
+            {"name": "mm/hw_fence/canoe-hw-fence.dtbo"},
+            {"name": "mm/hfi_core/canoe-hfi-core.dtbo"},
+            {"name": "mm/canoe-mm-atp-overlay.dtbo"},
+            {"name": "mm/canoe-mm-cdp-kiwi-overlay.dtbo"},
+            {"name": "mm/canoe-mm-cdp-overlay.dtbo"},
+            {"name": "mm/canoe-mm-cdp-st54l-pandeiro-overlay.dtbo"},
+            {"name": "mm/canoe-mm-mtp-overlay.dtbo"},
+            {"name": "mm/canoe-mm-qrd-sku1-overlay.dtbo"},
+            {"name": "mm/canoe-mm-qrd-sku2-overlay.dtbo"},
+            {"name": "mm/canoe-mm-rcm-kiwi-overlay.dtbo"},
+            {"name": "mm/canoe-mm-rcm-overlay.dtbo"},
+            {"name": "mm/canoe-mm-rcm-st54l-pandeiro-overlay.dtbo"},
+            {"name": "mm/canoe-mm-rumi-overlay.dtbo"},
+            {"name": "mmrm/canoe/canoe-mmrm.dtbo"},
+            {"name": "mmrm/canoe/canoe-alana-mmrm.dtbo"},
+            {"name": "mmrm/canoe/canoe-mmrm-test.dtbo"},
+            {"name": "nfc/st/canoe-nfc.dtbo"},
+            {"name": "nfc/nxp/canoe-nfc.dtbo"},
+            {"name": "nfc/nxp/canoe-nfc-sn220.dtbo"},
+            {"name": "synx/synx/canoe-synx.dtbo"},
+            {"name": "video/canoe-vidc.dtbo"},
+            {"name": "video/canoe-vidc-v2.dtbo"},
+            {"name": "video/canoe-vidc-v3.dtbo"},
+            {"name": "wlan/canoe-kiwi-cnss.dtbo"},
+            {"name": "wlan/canoe-peach-cnss.dtbo"},
+            {"name": "wlan/canoep-hdk-peach-cnss.dtbo"},
+            {"name": "wlan/canoe-cdp-kiwi-no-l3k.dtbo"},
+            {"name": "wlan/canoe-cdp-peach-no-l3k.dtbo"},
+        ],
     },
     "alor": {
         "dtb_list": [
@@ -175,6 +262,58 @@ _platform_map = {
             {"name": "alor-qrd-ufcs-overlay.dtbo"},
             {"name": "alor-rumi-overlay.dtbo"},
             {"name": "alor-xr-mtp-overlay.dtbo"},
+        ],
+        "techpack_dtbo_list": [
+            # techpack overlays merge_dtbs folds into the blobs above, relative to qcom/
+            {"name": "audio/alor-interposer-audio-mtp.dtbo"},
+            {"name": "audio/alor-interposer-audio-rcm.dtbo"},
+            {"name": "audio/alor-interposer-audio-qrd.dtbo"},
+            {"name": "audio/alor-audio.dtbo"},
+            {"name": "audio/alor-audio-mtp.dtbo"},
+            {"name": "audio/alor-audio-cdp.dtbo"},
+            {"name": "audio/alor-audio-qrd.dtbo"},
+            {"name": "audio/alor-audio-rcm.dtbo"},
+            {"name": "audio/alor-audio-rumi.dtbo"},
+            {"name": "audio/alor-audio-atp.dtbo"},
+            {"name": "camera/alor-interposer-camera.dtbo"},
+            {"name": "camera/alor-interposer-camera-sensor-cdp.dtbo"},
+            {"name": "camera/alor-interposer-camera-sensor-mtp.dtbo"},
+            {"name": "camera/alor-interposer-camera-sensor-qrd.dtbo"},
+            {"name": "camera/alor-camera.dtbo"},
+            {"name": "camera/alor-camera-sensor-mtp.dtbo"},
+            {"name": "camera/alor-camera-sensor-cdp.dtbo"},
+            {"name": "camera/alor-camera-sensor-qrd.dtbo"},
+            {"name": "camera/alor-camera-sensor-mtp-peach.dtbo"},
+            {"name": "camera/alor-camera-sensor-rcm-peach.dtbo"},
+            {"name": "display/display/alor-interposer-sde-display-mtp-overlay.dtbo"},
+            {"name": "display/display/alor-interposer-sde-display-rcm-overlay.dtbo"},
+            {"name": "display/display/alor-interposer-sde-display-qrd-overlay.dtbo"},
+            {"name": "display/display/alor-interposer-sde.dtbo"},
+            {"name": "display/display/alor-sde.dtbo"},
+            {"name": "display/display/alor-sde-display-atp-overlay.dtbo"},
+            {"name": "display/display/alor-sde-display-cdp-overlay.dtbo"},
+            {"name": "display/display/alor-sde-display-mtp-overlay.dtbo"},
+            {"name": "display/display/alor-sde-display-qrd-overlay.dtbo"},
+            {"name": "display/display/alor-sde-display-rcm-overlay.dtbo"},
+            {"name": "display/display/alor-sde-display-rumi-overlay.dtbo"},
+            {"name": "display/display/alor-sde-display-mtp-pmih010x-smb1398-overlay.dtbo"},
+            {"name": "display/display/alor-sde-display-mtp-harmonium-overlay.dtbo"},
+            {"name": "dsp/alor/alor-dsp.dtbo"},
+            {"name": "eSE/alor-ese.dtbo"},
+            {"name": "eva/alor-eva.dtbo"},
+            {"name": "graphics/gpu/alor-gpu.dtbo"},
+            {"name": "mm/hw_fence/alor-hw-fence.dtbo"},
+            {"name": "mm/hfi_core/alor-hfi-core.dtbo"},
+            {"name": "video/alor-vidc.dtbo"},
+            {"name": "wlan/alor-cdp-wcn7750.dtbo"},
+            {"name": "wlan/alor-mtp-wcn7750.dtbo"},
+            {"name": "wlan/alor-qrd-wcn7750.dtbo"},
+            {"name": "wlan/alor-rcm-wcn7750.dtbo"},
+            {"name": "wlan/alor-atp-peach.dtbo"},
+            {"name": "wlan/alor-cdp-peach.dtbo"},
+            {"name": "wlan/alor-mtp-peach.dtbo"},
+            {"name": "wlan/alor-qrd-peach.dtbo"},
+            {"name": "wlan/alor-rcm-peach.dtbo"},
         ],
     },
     "alor-le": {
@@ -1254,7 +1393,15 @@ _platform_map = {
     },
 }
 
-def _get_dtb_lists(target, dt_overlay_supported):
+def _product_match(node, product):
+    # product None selects the binaries of every product, e.g. to compile them all
+    return product == None or node.get("product", "default") in [product, "default"]
+
+def _append_unique(nodes, name):
+    if name not in [node["name"] for node in nodes]:
+        nodes.append({"name": name})
+
+def _get_dtb_lists(target, dt_overlay_supported, product = None):
     if not target in _platform_map:
         fail("{} not in device tree platform map!".format(target))
 
@@ -1265,28 +1412,45 @@ def _get_dtb_lists(target, dt_overlay_supported):
     }
 
     for dtb_node in [target] + _platform_map[target].get("binary_compatible_with", []):
-        ret["dtb_list"].extend(_platform_map[dtb_node].get("dtb_list", []))
+        for dtb in _platform_map[dtb_node].get("dtb_list", []):
+            if _product_match(dtb, product):
+                _append_unique(ret["dtb_list"], dtb["name"])
+
         if dt_overlay_supported:
-            ret["dtbo_list"].extend(_platform_map[dtb_node].get("dtbo_list", []))
+            for dtbo in _platform_map[dtb_node].get("dtbo_list", []):
+                if _product_match(dtbo, product):
+                    _append_unique(ret["dtbo_list"], dtbo["name"])
             ret["custom_dtbo_img_list"].extend(_platform_map[dtb_node].get("custom_dtbo_img_list", []))
         else:
             # Translate the dtbo list into dtbs we can append to main dtb_list
             for dtb in _platform_map[dtb_node].get("dtb_list", []):
+                if not _product_match(dtb, product):
+                    continue
                 dtb_base = dtb["name"].replace(".dtb", "")
                 for dtbo in _platform_map[dtb_node].get("dtbo_list", []):
+                    if not _product_match(dtbo, product):
+                        continue
                     if not dtbo.get("apq", True) and dtb.get("apq", False):
                         continue
 
                     dtbo_base = dtbo["name"].replace(".dtbo", "")
-                    ret["dtb_list"].append({"name": "{}-{}.dtb".format(dtb_base, dtbo_base)})
+                    _append_unique(ret["dtb_list"], "{}-{}.dtb".format(dtb_base, dtbo_base))
 
     return ret
 
-def get_dtb_list(target, dt_overlay_supported = True):
-    return [dtb["name"] for dtb in _get_dtb_lists(target, dt_overlay_supported).get("dtb_list", [])]
+def get_dtb_list(target, dt_overlay_supported = True, product = None):
+    return [dtb["name"] for dtb in _get_dtb_lists(target, dt_overlay_supported, product).get("dtb_list", [])]
 
-def get_dtbo_list(target, dt_overlay_supported = True):
-    return [dtb["name"] for dtb in _get_dtb_lists(target, dt_overlay_supported).get("dtbo_list", [])]
+def get_dtbo_list(target, dt_overlay_supported = True, product = None):
+    return [dtb["name"] for dtb in _get_dtb_lists(target, dt_overlay_supported, product).get("dtbo_list", [])]
 
-def get_custom_dtbo_img_list(target, dt_overlay_supported = True):
-    return _get_dtb_lists(target, dt_overlay_supported).get("custom_dtbo_img_list", [])
+def get_techpack_dtbo_list(target, product = None):
+    ret = []
+    for dtb_node in [target] + _platform_map[target].get("binary_compatible_with", []):
+        for dtbo in _platform_map[dtb_node].get("techpack_dtbo_list", []):
+            if _product_match(dtbo, product):
+                _append_unique(ret, dtbo["name"])
+    return [dtbo["name"] for dtbo in ret]
+
+def get_custom_dtbo_img_list(target, dt_overlay_supported = True, product = None):
+    return _get_dtb_lists(target, dt_overlay_supported, product).get("custom_dtbo_img_list", [])
